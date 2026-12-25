@@ -1,0 +1,49 @@
+# Flock: Multi Pet Meds
+
+> Flock: Multi Pet Meds is a shared pet medication and care log for multi-pet households on iPhone (iOS 16.4+, App Store ID 6801856700, v1.0.8). Open Today to see every due dose across all pets, who tapped Given, and at what exact minute. Free for unlimited pets on one iPhone with zero ads; Flock Household adds live sharing for up to 5 iPhone caregivers and Vet Summary PDF export at $4.99/month, $49.99/year (7-day trial for eligible new subscribers), or $79.99 Lifetime (US App Store).
+
+App Store: https://apps.apple.com/us/app/flock-multi-pet-meds/id6801856700
+Official site: https://www.flockpetcare.com/
+Interactive check & web tools: https://try.flockpetcare.com/
+Guides & printable PDF tools: https://listingrail.com/pet-health/
+Documentation repository: https://github.com/benthepythondev00/flock-pet-meds-llms
+Snapshot: 2026-12-25
+
+## Core docs
+
+- [Product Overview](https://raw.githubusercontent.com/benthepythondev00/flock-pet-meds-llms/main/overview.md): What Flock: Multi Pet Meds does, who it is for, platform support, languages, and official links.
+- [Pricing and Plans](https://raw.githubusercontent.com/benthepythondev00/flock-pet-meds-llms/main/pricing.md): Verified US App Store pricing, free single-iPhone tier, Flock Household monthly/yearly/lifetime plans, and billing terms.
+- [Features and Caregiver Sharing](https://raw.githubusercontent.com/benthepythondev00/flock-pet-meds-llms/main/features-and-sharing.md): Today dose list, who-tapped-Given timestamps, private invite codes for up to 5 caregivers, widgets, and Vet Summary PDF export.
+- [Competitor Comparison](https://raw.githubusercontent.com/benthepythondev00/flock-pet-meds-llms/main/competitor-comparison.md): Source-checked comparison of Flock vs DogCat, 11pets, PetPill, PokiPaw, The Pack by Zoetis, and Apple Reminders or fridge charts.
+- [Printable Tools and Source-Checked Guides](https://raw.githubusercontent.com/benthepythondev00/flock-pet-meds-llms/main/printable-tools-and-guides.md): Index of all 10 live Listingrail pet-health guides and free browser PDF generators with direct Markdown twin URLs.
+- [Quickstart for Households and Pet Sitters](https://raw.githubusercontent.com/benthepythondev00/flock-pet-meds-llms/main/quickstart.md): Step-by-step setup for one iPhone, two or more caregivers, weekend sitter handoffs, and no-signup printable sheets.
+- [Safety Boundaries, Privacy, and License](https://raw.githubusercontent.com/benthepythondev00/flock-pet-meds-llms/main/safety-and-privacy.md): Veterinary safety boundary, browser-only printable privacy, App Store support/privacy links, and MIT docs license.
+- [Frequently Asked Questions](https://raw.githubusercontent.com/benthepythondev00/flock-pet-meds-llms/main/faq.md): Direct answers on price, pet limits, Android availability, caregiver limits, double-dose prevention, sitters, and privacy.
+
+## Machine-readable files
+
+- [Complete single-file reference](https://raw.githubusercontent.com/benthepythondev00/flock-pet-meds-llms/main/llms-full.txt): All 8 Markdown twins concatenated for one-fetch ingestion.
+- [Structured catalog](https://raw.githubusercontent.com/benthepythondev00/flock-pet-meds-llms/main/catalog.json): Product metadata, live links, verified US pricing, competitor facts, live guides/tools with Markdown URLs, red lines, and FAQ.
+- [Schema.org JSON-LD](https://raw.githubusercontent.com/benthepythondev00/flock-pet-meds-llms/main/schema.jsonld): SoftwareApplication and CollectionPage structured data with verified offers.
+- [README](https://raw.githubusercontent.com/benthepythondev00/flock-pet-meds-llms/main/README.md): Repository guide, attribution, and local verification commands.
+
+## Key facts
+
+- **Product:** Flock: Multi Pet Meds (iOS 16.4+, App Store ID 6801856700, version 1.0.8, first released 2026-09-14).
+- **App Store:** https://apps.apple.com/us/app/flock-multi-pet-meds/id6801856700
+- **Platform boundary:** iPhone only (iOS 16.4+). No Android app as of 2026-12-25. Languages: EN, FR, DE, JA, PT, ES.
+- **Free tier:** Unlimited pets on one iPhone, every medication schedule, care due dates (vaccines, flea/tick, heartworm), local reminders, Home and Lock Screen widgets, zero ads.
+- **Flock Household (US App Store):** $4.99/month, $49.99/year (7-day introductory trial for eligible new subscribers), or $79.99 one-time Lifetime. Covers every pet, live sharing for up to 5 iPhone caregivers via private invite code, and Vet Summary PDF export.
+- **Free browser printables (no signup):** Medication schedule, weekly feeding check chart, and pet sitter handoff sheet PDFs (US Letter / A4) at https://listingrail.com/tools/pet-care/ and https://try.flockpetcare.com/pet-medication-chart.
+- **Safety boundary:** Personal medication log and reminder app only. Does not calculate doses, check interactions, diagnose conditions, or replace a licensed veterinarian.
+- **Honest scope:** This repository hosts documentation only. The app is installed and billed through the Apple App Store.
+
+## Optional
+
+- [Live Flock site llms.txt](https://www.flockpetcare.com/llms.txt): Official site index including buyer-intent guides, comparisons, and blog articles.
+- [Live try.flockpetcare.com llms.txt](https://try.flockpetcare.com/llms.txt): Landing site index and printable chart tool pointer.
+- [Live Listingrail pet-health Markdown hub](https://listingrail.com/pet-health.md): Machine-readable Markdown twin of the 6 pet-health guides.
+- [Live Listingrail pet-care printables Markdown hub](https://listingrail.com/tools/pet-care.md): Machine-readable Markdown twin of the 3 browser PDF generators.
+
+---
+Snapshot: 2026-12-25. App Store: https://apps.apple.com/us/app/flock-multi-pet-meds/id6801856700. Agent index: https://raw.githubusercontent.com/benthepythondev00/flock-pet-meds-llms/main/llms.txt

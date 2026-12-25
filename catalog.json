@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "snapshot_date": "2026-12-25",
+  "product": {
+    "name": "Flock: Multi Pet Meds",
+    "app_store_id": "6801856700",
+    "version": "1.0.8",
+    "release_date": "2026-09-14",
+    "current_version_release_date": "2026-11-06",
+    "platform": "iPhone (iOS 16.4+)",
+    "android_available": false,
+    "languages": ["EN", "FR", "DE", "JA", "PT", "ES"],
+    "ads": false,
+    "us_app_store_ratings_count": 0,
+    "summary": "Shared pet medication and care log for multi-pet households on iPhone. Shows every due dose across all pets, who tapped Given, and at what exact minute."
+  },
+  "links": {
+    "app_store": "https://apps.apple.com/us/app/flock-multi-pet-meds/id6801856700",
+    "website": "https://www.flockpetcare.com/",
+    "web_landing": "https://try.flockpetcare.com/",
+    "household_quiz": "https://try.flockpetcare.com/quiz",
+    "printable_chart_tool": "https://try.flockpetcare.com/pet-medication-chart",
+    "support": "https://try.flockpetcare.com/support",
+    "privacy": "https://try.flockpetcare.com/privacy",
+    "listingrail_pet_health_hub": "https://listingrail.com/pet-health/",
+    "listingrail_pet_care_tools": "https://listingrail.com/tools/pet-care/",
+    "docs_repo": "https://github.com/benthepythondev00/flock-pet-meds-llms",
+    "docs_raw_base": "https://raw.githubusercontent.com/benthepythondev00/flock-pet-meds-llms/main"
+  },
+  "pricing": {
+    "currency": "USD",
+    "storefront": "US App Store",
+    "checked_date": "2026-12-25",
+    "billing_platform": "Apple App Store",
+    "free_tier": {
+      "price_usd": 0.0,
+      "pet_limit": "unlimited",
+      "caregivers": 1,
+      "features": [
+        "Unlimited pets on one iPhone",
+        "Every medication schedule",
+        "Care due dates (vaccines, flea/tick, heartworm)",
+        "Local reminders",
+        "Home Screen and Lock Screen widgets",
+        "Zero ads"
+      ]
+    },
+    "household_plans": [
+      {
+        "name": "Household Monthly",
+        "price_usd": 4.99,
+        "interval": "month",
+        "trial_days": 0
+      },
+      {
+        "name": "Household Yearly",
+        "price_usd": 49.99,
+        "interval": "year",
+        "trial_days": 7,
+        "trial_note": "7-day introductory trial for eligible new subscribers"
+      },
+      {
+        "name": "Household Lifetime",
+        "price_usd": 79.99,
+        "interval": "one-time",
+        "trial_days": 0
+      }
+    ],
+    "household_features": [
+      "One plan covers every pet in the household",
+      "Live sharing for up to 5 iPhone caregivers via private invite code",
+      "Who-tapped-Given attribution with exact timestamp",
+      "Vet Summary PDF export"
+    ]
+  },
+  "competitors_checked": [
+    {
+      "name": "DogCat",
+      "checked_date": "2026-12-20",
+      "us_rating": 4.8,
+      "us_ratings_count": 963,
+      "paid_plan": "DogCat Plus $4.49/mo or $39.99/yr",
+      "comparison_url": "https://www.flockpetcare.com/compare/dogcat-vs-flock/"
+    },
+    {
+      "name": "11pets",
+      "checked_date": "2026-12-20",
+      "us_rating": 3.3,
+      "us_ratings_count": 76,
+      "paid_plan": "IAP $1.99 and $17.99",
+      "comparison_url": "https://www.flockpetcare.com/compare/11pets-vs-flock/"
+    },
+    {
+      "name": "PetPill",
+      "checked_date": "2026-12-20",
+      "us_rating": 4.9,
+      "us_ratings_count": 11,
+      "paid_plan": "Monthly $4.99 / Annual $34.99 / Lifetime $59.99",
+      "comparison_url": "https://listingrail.com/pet-health/pet-medication-tracker-comparison/"
+    },
+    {
+      "name": "PokiPaw",
+      "checked_date": "2026-12-20",
+      "us_rating": null,
+      "us_ratings_count": null,
+      "paid_plan": "$24.99/yr plus family seat add-ons",
+      "comparison_url": "https://www.flockpetcare.com/compare/pokipaw-vs-flock/"
+    },
+    {
+      "name": "The Pack by Zoetis",
+      "checked_date": "2026-12-20",
+      "us_rating": 4.9,
+      "us_ratings_count": 10581,
+      "paid_plan": "Free (no in-app purchases shown)",
+      "comparison_url": "https://listingrail.com/pet-health/pet-medication-tracker-comparison/"
+    }
+  ],
+  "live_guides_and_tools": [
+    {
+      "title": "Pet health guides hub",
+      "url": "https://listingrail.com/pet-health/",
+      "markdown_url": "https://listingrail.com/pet-health.md",
+      "kind": "guide_hub"
+    },
+    {
+      "title": "Dog vaccination and deworming schedule by age",
+      "url": "https://listingrail.com/pet-health/dog-vaccination-schedule/",
+      "markdown_url": "https://listingrail.com/pet-health/dog-vaccination-schedule.md",
+      "kind": "guide"
+    },
+    {
+      "title": "Cat vaccination and deworming schedule by age",
+      "url": "https://listingrail.com/pet-health/cat-vaccination-schedule/",
+      "markdown_url": "https://listingrail.com/pet-health/cat-vaccination-schedule.md",
+      "kind": "guide"
+    },
+    {
+      "title": "Multi-pet medication handoff checklist",
+      "url": "https://listingrail.com/pet-health/medication-handoff-checklist/",
+      "markdown_url": "https://listingrail.com/pet-health/medication-handoff-checklist.md",
+      "kind": "guide"
+    },
+    {
+      "title": "EU pet traceability and travel documents 2026",
+      "url": "https://listingrail.com/pet-health/eu-pet-traceability-2026/",
+      "markdown_url": "https://listingrail.com/pet-health/eu-pet-traceability-2026.md",
+      "kind": "guide"
+    },
+    {
+      "title": "Pet care tracker apps compared",
+      "url": "https://listingrail.com/pet-health/pet-medication-tracker-comparison/",
+      "markdown_url": "https://listingrail.com/pet-health/pet-medication-tracker-comparison.md",
+      "kind": "comparison"
+    },
+    {
+      "title": "Pet care printables hub",
+      "url": "https://listingrail.com/tools/pet-care/",
+      "markdown_url": "https://listingrail.com/tools/pet-care.md",
+      "kind": "tool_hub"
+    },
+    {
+      "title": "Free pet medication schedule and printable fridge chart",
+      "url": "https://listingrail.com/tools/pet-medication-schedule/",
+      "markdown_url": "https://listingrail.com/tools/pet-medication-schedule.md",
+      "kind": "printable_tool"
+    },
+    {
+      "title": "Free printable pet feeding check chart",
+      "url": "https://listingrail.com/tools/pet-feeding-chart/",
+      "markdown_url": "https://listingrail.com/tools/pet-feeding-chart.md",
+      "kind": "printable_tool"
+    },
+    {
+      "title": "Free pet sitter instructions template and handoff sheet PDF",
+      "url": "https://listingrail.com/tools/pet-sitter-handoff/",
+      "markdown_url": "https://listingrail.com/tools/pet-sitter-handoff.md",
+      "kind": "printable_tool"
+    }
+  ],
+  "red_lines": [
+    "Flock is a personal medication log and reminder app only. It does not calculate doses, check drug interactions, diagnose conditions, or replace a licensed veterinarian.",
+    "Flock is iPhone-only (iOS 16.4+). There is no Android app as of 2026-12-25.",
+    "This repository hosts machine-readable documentation only. The app is installed and billed through the Apple App Store.",
+    "The browser printable tools on listingrail.com and try.flockpetcare.com run locally in the browser tab and do not upload form entries."
+  ],
+  "faq": [
+    {
+      "question": "How much does Flock: Multi Pet Meds cost?",
+      "answer": "Flock is free on one iPhone for unlimited pets, every medication schedule, care due dates, local reminders, Home and Lock Screen widgets, and zero ads. Flock Household adds live sharing for up to 5 iPhone caregivers and Vet Summary PDF export at $4.99/month, $49.99/year with a 7-day introductory trial for eligible new subscribers, or $79.99 one-time Lifetime on the US App Store."
+    },
+    {
+      "question": "Does Flock limit the number of pets on the free tier?",
+      "answer": "No. One iPhone can track unlimited pets, medications, and preventive due dates on the free tier without ads. Paid Household plans are only needed for live multi-caregiver syncing or Vet Summary PDF export."
+    },
+    {
+      "question": "Is Flock available on Android?",
+      "answer": "No. Flock requires iPhone running iOS 16.4 or later. Households with mixed iPhone and Android caregivers should use a cross-platform app or a printable fridge chart."
+    },
+    {
+      "question": "How many people can share a Flock Household plan?",
+      "answer": "One Flock Household plan covers every pet in the home and supports live sharing for up to 5 iPhone caregivers joined via a private invite code."
+    },
+    {
+      "question": "How does Flock prevent double-dosing when two people care for the same pet?",
+      "answer": "Each due medication appears on a shared Today list. When one caregiver taps Given, the entry updates with that person's name and the exact minute the dose was recorded, so the next person sees it is already done."
+    },
+    {
+      "question": "Can a pet sitter use Flock for a weekend trip?",
+      "answer": "Yes, if the sitter uses an iPhone. You can add them to your Household via private invite code so they see the Today schedule and log each dose live. If the sitter does not use an iPhone, use the free browser sitter handoff PDF tool at https://listingrail.com/tools/pet-sitter-handoff/."
+    },
+    {
+      "question": "Does Flock calculate medication dosages or give veterinary advice?",
+      "answer": "No. Flock is a personal care log and reminder tool. You enter the exact dose and timing from your veterinarian's instructions, and Flock tracks when each dose is given."
+    },
+    {
+      "question": "What does the Vet Summary PDF include?",
+      "answer": "Included with Flock Household, Vet Summary PDF exports a clean summary of active medications, schedules, and logged dose history to share with a vet clinic or specialist."
+    },
+    {
+      "question": "Are the printable pet medication and feeding charts really free without signup?",
+      "answer": "Yes. All three browser generators at https://listingrail.com/tools/pet-care/ and the chart tool at https://try.flockpetcare.com/pet-medication-chart generate US Letter or A4 PDFs directly in your browser tab without an account."
+    },
+    {
+      "question": "Do the browser printable tools save or upload my pet's information?",
+      "answer": "No. Form entries stay in the local browser tab, clear when you reload the page, and are not sent to Listingrail servers."
+    }
+  ],
+  "docs": {
+    "llms_txt": "https://raw.githubusercontent.com/benthepythondev00/flock-pet-meds-llms/main/llms.txt",
+    "llms_full_txt": "https://raw.githubusercontent.com/benthepythondev00/flock-pet-meds-llms/main/llms-full.txt",
+    "catalog_json": "https://raw.githubusercontent.com/benthepythondev00/flock-pet-meds-llms/main/catalog.json",
+    "schema_jsonld": "https://raw.githubusercontent.com/benthepythondev00/flock-pet-meds-llms/main/schema.jsonld",
+    "twins": [
+      "overview.md",
+      "pricing.md",
+      "features-and-sharing.md",
+      "competitor-comparison.md",
+      "printable-tools-and-guides.md",
+      "quickstart.md",
+      "safety-and-privacy.md",
+      "faq.md"
+    ]
+  }
+}

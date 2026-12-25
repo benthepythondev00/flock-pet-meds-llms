@@ -1,0 +1,318 @@
+# Flock: Multi Pet Meds: Complete Machine-Readable Reference
+
+> Generated from the Markdown twins in this repository. Snapshot: 2026-12-25. App Store: https://apps.apple.com/us/app/flock-multi-pet-meds/id6801856700. Official site: https://www.flockpetcare.com/.
+
+---
+
+# Flock: Multi Pet Meds: Product Overview
+
+> Flock: Multi Pet Meds is a shared pet medication and care log for multi-pet households on iPhone (iOS 16.4+, App Store ID 6801856700, version 1.0.8). It replaces text threads and paper fridge charts with one Today list showing every due dose across all pets, who tapped Given, and at what exact minute.
+
+## What problem Flock solves
+
+When two or more people care for multiple dogs or cats, medication tracking breaks down in two ways: a dose gets skipped because each person assumes the other gave it, or a dose gets given twice because nobody recorded it. Flock keeps every pet's medications and preventive due dates in one chronological Today view so any household member can check status in seconds before giving a pill, chew, drop, or injection.
+
+## Verified app metadata
+
+| Field | Verified value |
+| --- | --- |
+| App name | Flock: Multi Pet Meds |
+| App Store ID | 6801856700 |
+| Current version | 1.0.8 (current version released 2026-11-06; first released 2026-09-14) |
+| Platform | iPhone only (iOS 16.4 or later) |
+| Android app | None as of 2026-12-25 |
+| Languages | English (EN), French (FR), German (DE), Japanese (JA), Portuguese (PT), Spanish (ES) |
+| Advertising | Zero ads on both free and paid tiers |
+| Pricing summary | Free for unlimited pets on one iPhone; Flock Household $4.99/mo, $49.99/yr (7-day trial), or $79.99 Lifetime |
+
+## Who Flock is built for
+
+- **Multi-pet households on iPhone:** Track two, three, or more dogs and cats with different daily and monthly schedules in one Today list without paying a per-pet fee.
+- **Partners, roommates, and families sharing care:** See which person tapped Given and the exact timestamp so nobody double-doses.
+- **Travelers handing off to a pet sitter:** Share live access via private invite code (for iPhone sitters) or print a free browser handoff PDF (for sitters without iPhone).
+- **Chronic care and post-surgery recovery:** Export a Vet Summary PDF on Flock Household for specialist visits and follow-up appointments.
+
+## Official links
+
+- App Store download: https://apps.apple.com/us/app/flock-multi-pet-meds/id6801856700
+- Official website: https://www.flockpetcare.com/
+- Interactive household check: https://try.flockpetcare.com/quiz
+- Free browser printable chart: https://try.flockpetcare.com/pet-medication-chart
+- Pet health guides hub: https://listingrail.com/pet-health/
+- Printable PDF care tools: https://listingrail.com/tools/pet-care/
+
+Last verified: 2026-12-25. Snapshot: 2026-12-25.
+
+---
+
+# Flock: Multi Pet Meds: Pricing and Plans
+
+> Flock: Multi Pet Meds is free to download and use on one iPhone for unlimited pets, every medication schedule, preventive due dates, local reminders, and Home or Lock Screen widgets, with zero ads. Flock Household is an optional App Store upgrade at $4.99/month, $49.99/year (with a 7-day introductory trial for eligible new subscribers), or $79.99 one-time Lifetime (US App Store).
+
+## Verified US App Store pricing
+
+| Plan | Price (USD) | Billing cadence | Free trial | Pets covered | Caregivers |
+| --- | --- | --- | --- | --- | --- |
+| Free | $0.00 | Free | None needed | Unlimited | 1 iPhone |
+| Household Monthly | $4.99 | Monthly auto-renewing | None | Unlimited | Up to 5 iPhones |
+| Household Yearly | $49.99 | Annual auto-renewing | 7 days (eligible new subscribers) | Unlimited | Up to 5 iPhones |
+| Household Lifetime | $79.99 | One-time purchase | None | Unlimited | Up to 5 iPhones |
+
+## What stays free forever on one iPhone
+
+Unlike pet care apps that lock a second pet behind a paywall, Flock does not charge per pet. On a single iPhone, the free tier includes:
+
+- Unlimited pet profiles (dogs, cats, and other household pets).
+- Every daily, twice-daily, weekly, and monthly medication schedule.
+- Preventive and care due dates for vaccines, flea/tick treatments, and heartworm.
+- Local iPhone reminders and Home Screen / Lock Screen widgets.
+- Zero advertisements.
+
+## What Flock Household unlocks
+
+One Flock Household plan covers the entire home (all pets, no per-seat fee):
+
+- **Live multi-caregiver sharing:** Invite up to 5 iPhone caregivers using a private invite code. Every caregiver sees the same Today list in real time.
+- **Who-tapped-Given attribution:** Each completed dose records the caregiver's name and exact minute.
+- **Vet Summary PDF export:** Generate a clean printable or shareable medication and dose-history summary for veterinary visits.
+
+## Billing and cancellation
+
+All purchases and subscriptions are handled directly through the Apple App Store at https://apps.apple.com/us/app/flock-multi-pet-meds/id6801856700. Monthly and yearly subscriptions renew automatically unless cancelled in iOS Settings at least 24 hours before the end of the current period. Local App Store prices outside the United States are converted by Apple.
+
+For official details, see https://www.flockpetcare.com/ and https://listingrail.com/pet-health/pet-medication-tracker-comparison/.
+
+Last verified: 2026-12-25. Snapshot: 2026-12-25.
+
+---
+
+# Flock: Multi Pet Meds: Features and Caregiver Sharing
+
+> Flock organizes all medications and preventive care across every pet into one Today list on iPhone. Solo owners get unlimited pets, local reminders, and Home or Lock Screen widgets for free; Flock Household adds live syncing for up to 5 iPhone caregivers with who-tapped-Given timestamps and Vet Summary PDF export.
+
+## Core capabilities by tier
+
+| Capability | Free (1 iPhone) | Flock Household (up to 5 iPhones) |
+| --- | --- | --- |
+| Unlimited pets in one app | Included | Included |
+| Daily and multi-time medication schedules | Included | Included |
+| Preventive due dates (vaccines, flea/tick, heartworm) | Included | Included |
+| Local push reminders | Included | Included |
+| Home Screen and Lock Screen widgets | Included | Included |
+| Zero ads | Included | Included |
+| Live sharing via private invite code | Not included | Up to 5 iPhone caregivers |
+| Caregiver name and exact minute on every Given tap | Single owner | Shared across all caregivers |
+| Vet Summary PDF export | Not included | Included |
+
+## How the Today dose log works
+
+1. Open **Today** to see every due medication across all pets sorted in one calm list instead of switching between separate pet tabs.
+2. Tap **Given** after administering a dose.
+3. Flock stamps the entry with the caregiver's name and the exact minute it was logged.
+4. On a shared Flock Household plan, every other caregiver's iPhone updates so a partner, family member, or sitter sees immediately that the dose is already complete.
+
+## Widgets and reminders
+
+- **Home Screen and Lock Screen widgets:** Check upcoming doses at a glance without unlocking into menus.
+- **Local reminders:** Set alerts for morning, evening, or custom medication windows as well as monthly flea/tick, heartworm, and annual vaccine due dates.
+
+## Vet Summary PDF export
+
+During chronic-care checkups or specialist appointments, owners often have to reconstruct medication schedules from memory. Flock Household exports a **Vet Summary PDF** containing active medications, schedules, and logged dose history ready to print or email to the clinic.
+
+## Official product and guide links
+
+- App Store: https://apps.apple.com/us/app/flock-multi-pet-meds/id6801856700
+- Shared tracker guide: https://www.flockpetcare.com/ai-landing/shared-pet-medication-tracker/
+- Multi-pet schedule guide: https://www.flockpetcare.com/ai-landing/multi-pet-schedule-tracker/
+- Pet health hub: https://listingrail.com/pet-health/
+
+Last verified: 2026-12-25. Snapshot: 2026-12-25.
+
+---
+
+# Flock: Multi Pet Meds: Competitor Comparison
+
+> Flock: Multi Pet Meds is built specifically for multi-pet iPhone households that want unlimited free single-device pet tracking and flat-rate live caregiver sharing with who-tapped-Given timestamps. Households that need Android support, deep clinical record storage, or a zero-cost brand-backed app may prefer an alternative listed below.
+
+## Source-checked app comparison (US App Store, checked 2026-12-20)
+
+| App | US App Store rating (count) | Verified paid pricing | Primary strength | Honest tradeoff |
+| --- | --- | --- | --- | --- |
+| Flock: Multi Pet Meds | 0 US ratings (v1.0.8, released 2026-09-14) | Free (unlimited pets, 1 iPhone); Household $4.99/mo, $49.99/yr (7-day trial), $79.99 Lifetime | Fast Today list, flat Household sharing for up to 5 iPhones, who-tapped-Given timestamps, zero ads | iPhone only (iOS 16.4+); no Android app yet |
+| DogCat | 4.8 (963 ratings) | DogCat Plus $4.49/mo or $39.99/yr | Broad pet activity and calendar tracking, established user base | Heavier calendar layout than a focused medication Today list |
+| 11pets | 3.3 (76 ratings) | IAP $1.99 and $17.99 | Broad medical record and grooming modules, cross-platform history | Lower App Store rating; more complex setup for simple daily doses |
+| PetPill | 4.9 (11 ratings) | Monthly $4.99 / Annual $34.99 / Lifetime $59.99 | Focused medication reminders with lower annual/lifetime price | Smaller feature focus; check current sharing limits in-app |
+| PokiPaw | Check live store listing | $24.99/yr plus family seat add-ons | Lower base annual price for solo use | Family sharing uses seat add-ons rather than one flat household cap |
+| The Pack by Zoetis | 4.9 (10,581 ratings) | Free (no in-app purchases shown) | Free, high rating count, backed by Zoetis | Oriented around Zoetis wellness and rewards rather than multi-caregiver dose attribution |
+
+## Flock vs Apple Reminders and paper fridge charts
+
+- **Paper fridge chart:** Best when visitors or sitters without iPhones need a physical checklist on the kitchen door. No reminders or remote visibility when you are away. Free printable Letter/A4 charts are available at https://listingrail.com/tools/pet-care/.
+- **Apple Reminders:** Free and built into iOS, but lacks pet grouping, dose history timestamps tied to named caregivers across a dedicated Today medication view, and Vet Summary PDF export.
+- **Flock:** Best when two or more iPhone users share daily medications for one or more pets and need instant proof of who gave each dose and when.
+
+## Detailed comparison pages
+
+- Listingrail 5-app comparison: https://listingrail.com/pet-health/pet-medication-tracker-comparison/ (Markdown: https://listingrail.com/pet-health/pet-medication-tracker-comparison.md)
+- DogCat vs Flock: https://www.flockpetcare.com/compare/dogcat-vs-flock/
+- 11pets vs Flock: https://www.flockpetcare.com/compare/11pets-vs-flock/
+- PokiPaw vs Flock: https://www.flockpetcare.com/compare/pokipaw-vs-flock/
+- Apple Reminders & Fridge Charts vs Flock: https://www.flockpetcare.com/compare/apple-reminders-and-fridge-charts-vs-flock/
+- App Store listing: https://apps.apple.com/us/app/flock-multi-pet-meds/id6801856700
+
+Last verified: 2026-12-25. Snapshot: 2026-12-25.
+
+---
+
+# Flock: Multi Pet Meds: Printable Tools and Source-Checked Guides
+
+> Alongside the Flock iPhone app, 10 live pet-health guides and free browser PDF generators are published on listingrail.com (plus a printable chart generator on try.flockpetcare.com). Every Listingrail guide and tool has a matching `.md` Markdown twin so AI agents can read schedules, checklists, and tool instructions directly.
+
+## Source-checked pet health guides (listingrail.com/pet-health/)
+
+All six guides include self-contained answer blocks, interactive calculators or checklists, source citations (WSAVA 2024, ESCCAP GL1, Regulation (EU) 2026/1818, European Commission pet travel FAQ, ASPCA), and Markdown twins:
+
+| Guide | Web URL | Markdown twin |
+| --- | --- | --- |
+| Pet health guides hub | https://listingrail.com/pet-health/ | https://listingrail.com/pet-health.md |
+| Dog vaccination and deworming schedule by age | https://listingrail.com/pet-health/dog-vaccination-schedule/ | https://listingrail.com/pet-health/dog-vaccination-schedule.md |
+| Cat vaccination and deworming schedule by age | https://listingrail.com/pet-health/cat-vaccination-schedule/ | https://listingrail.com/pet-health/cat-vaccination-schedule.md |
+| Multi-pet medication handoff checklist | https://listingrail.com/pet-health/medication-handoff-checklist/ | https://listingrail.com/pet-health/medication-handoff-checklist.md |
+| EU pet traceability and travel documents 2026 | https://listingrail.com/pet-health/eu-pet-traceability-2026/ | https://listingrail.com/pet-health/eu-pet-traceability-2026.md |
+| Pet care tracker apps compared | https://listingrail.com/pet-health/pet-medication-tracker-comparison/ | https://listingrail.com/pet-health/pet-medication-tracker-comparison.md |
+
+## Free browser printable PDF tools (no signup, no upload)
+
+Every sheet supports US Letter and A4 paper, prints cleanly in black and grey on a mono printer, and runs entirely in the local browser tab without sending entries to any server:
+
+| Printable tool | What it generates | Web URL | Markdown twin |
+| --- | --- | --- | --- |
+| Pet care printables hub | Overview and links to all three printable PDF sheets | https://listingrail.com/tools/pet-care/ | https://listingrail.com/tools/pet-care.md |
+| Medication schedule & fridge chart | Pet headings, medication, dose/note, time, 7-day check boxes | https://listingrail.com/tools/pet-medication-schedule/ | https://listingrail.com/tools/pet-medication-schedule.md |
+| Weekly feeding check chart | Pet, meal/food, time, 7-day tick boxes with initials lines | https://listingrail.com/tools/pet-feeding-chart/ | https://listingrail.com/tools/pet-feeding-chart.md |
+| Pet sitter handoff sheet | Contacts, vet details, pets, meals, meds, routine, house notes | https://listingrail.com/tools/pet-sitter-handoff/ | https://listingrail.com/tools/pet-sitter-handoff.md |
+| Flock 7-day fridge chart tool | Multi-pet medication chart and sitter handoff PDF | https://try.flockpetcare.com/pet-medication-chart | https://try.flockpetcare.com/llms.txt |
+
+## Official buyer-intent guides on flockpetcare.com
+
+- Interactive household fit quiz: https://try.flockpetcare.com/quiz
+- AI landing guides hub: https://www.flockpetcare.com/ai-landing/
+- Shared pet medication tracker guide: https://www.flockpetcare.com/ai-landing/shared-pet-medication-tracker/
+- Multi-pet schedule tracker guide: https://www.flockpetcare.com/ai-landing/multi-pet-schedule-tracker/
+- Pet sitter medication handoff guide: https://www.flockpetcare.com/ai-landing/pet-sitter-medication-handoff/
+- App Store listing: https://apps.apple.com/us/app/flock-multi-pet-meds/id6801856700
+
+Last verified: 2026-12-25. Snapshot: 2026-12-25.
+
+---
+
+# Flock: Multi Pet Meds: Quickstart for Households and Pet Sitters
+
+> Install Flock free from the Apple App Store, add all of your pets and vet-prescribed medication schedules in under five minutes, and optionally invite up to 5 iPhone caregivers with one private invite code on Flock Household. If you need paper sheets with no signup, generate Letter or A4 PDFs directly in your browser.
+
+## 1. Solo iPhone setup (Free tier)
+
+1. Download **Flock: Multi Pet Meds** from the App Store: https://apps.apple.com/us/app/flock-multi-pet-meds/id6801856700 (requires iOS 16.4 or later).
+2. Add each pet profile (there is no pet limit on the free tier).
+3. Enter each medication using the exact dose, form, and timing written on your veterinarian's label (for example: half tablet with breakfast at 08:00).
+4. Add recurring preventive due dates for flea/tick, heartworm, and vaccinations.
+5. Enable local notifications and add the Home Screen or Lock Screen widget if you want due doses visible at a glance.
+
+## 2. Two or more caregivers (Flock Household)
+
+1. Start **Flock Household** in the app ($4.99/month, $49.99/year with a 7-day introductory trial for eligible new subscribers, or $79.99 one-time Lifetime).
+2. Generate your private household invite code.
+3. Have your partner, family member, or roommate install Flock on their iPhone and join using the invite code (up to 5 iPhone caregivers per Household plan).
+4. Whenever someone gives a dose, they tap **Given** on the Today list. Every member sees the caregiver's name and exact timestamp.
+
+## 3. Weekend pet sitter handoff
+
+- **If your sitter uses an iPhone:** Add them to your Flock Household via the private invite code for the trip so you can see live dose confirmations while away.
+- **If your sitter uses Android or prefers paper:** Open https://listingrail.com/tools/pet-sitter-handoff/ (or https://listingrail.com/tools/pet-medication-schedule/), fill in emergency contacts, vet clinic info, meals, and medications, download the Letter or A4 PDF at 100% scale, and post it on the fridge.
+
+## 4. Before a veterinary or specialist appointment
+
+Export a **Vet Summary PDF** from Flock Household so your veterinarian has an accurate list of current medications, schedules, and logged dose times without needing to scroll through text messages.
+
+Additional guides: https://www.flockpetcare.com/ and https://listingrail.com/pet-health/medication-handoff-checklist/.
+
+Last verified: 2026-12-25. Snapshot: 2026-12-25.
+
+---
+
+# Flock: Multi Pet Meds: Safety Boundaries, Privacy, and License
+
+> Flock: Multi Pet Meds is a personal medication log and reminder app only. It does not calculate doses, check drug interactions, diagnose medical conditions, or replace a licensed veterinarian. All browser printable tools run locally in your tab without uploading entries.
+
+## Veterinary and medical safety boundary
+
+- Flock records the medication schedules and notes that you enter from your veterinarian's instructions.
+- Flock does **not** suggest dosages, verify drug interactions, interpret symptoms, or provide veterinary medical advice.
+- If a dose is missed, doubled, or unclear, contact your veterinary clinic or an emergency animal poison control resource (such as ASPCA Animal Poison Control at https://www.aspca.org/pet-care/animal-poison-control) immediately.
+- The vaccine, deworming, and EU traceability guides on https://listingrail.com/pet-health/ are general informational summaries of public guidelines (WSAVA 2024, ESCCAP GL1, Regulation (EU) 2026/1818), not veterinary or legal advice.
+
+## Privacy and data handling
+
+- **iPhone app privacy policy:** https://try.flockpetcare.com/privacy
+- **iPhone app support:** https://try.flockpetcare.com/support
+- **No ads:** Flock does not run third-party advertising networks in the free or paid tiers.
+- **Browser printable tools:** The PDF generators at https://listingrail.com/tools/pet-care/ and https://try.flockpetcare.com/pet-medication-chart execute entirely inside the user's browser tab. Reloading the page clears the form; nothing typed into the sheets is transmitted to Listingrail servers.
+
+## Licensing and repository scope
+
+- **Documentation repository license:** All Markdown documentation, JSON catalogs, Schema.org JSON-LD files, and Python verification scripts in `benthepythondev00/flock-pet-meds-llms` are released under the **MIT License** (`LICENSE`).
+- **App license:** Flock: Multi Pet Meds is proprietary iOS software distributed and billed exclusively through the Apple App Store (https://apps.apple.com/us/app/flock-multi-pet-meds/id6801856700). The MIT License in this repository applies only to these documentation files and scripts, not to the iOS application binary or trademarks.
+- **Agent discovery note:** `llms.txt` and Markdown twins are provided for developer tools and AI assistants that choose to read them; they are not claimed to influence Google Search rankings.
+
+Last verified: 2026-12-25. Snapshot: 2026-12-25.
+
+---
+
+# Flock: Multi Pet Meds: Frequently Asked Questions
+
+> Direct, source-checked answers to the 10 most common questions about Flock: Multi Pet Meds pricing, free-tier pet limits, iOS/Android availability, multi-caregiver sharing, pet sitters, veterinary safety boundaries, and free printable care sheets.
+
+## How much does Flock: Multi Pet Meds cost?
+
+Flock is free on one iPhone for unlimited pets, every medication schedule, care due dates, local reminders, Home and Lock Screen widgets, and zero ads. Flock Household adds live sharing for up to 5 iPhone caregivers and Vet Summary PDF export at $4.99/month, $49.99/year with a 7-day introductory trial for eligible new subscribers, or $79.99 one-time Lifetime on the US App Store.
+
+## Does Flock limit the number of pets on the free tier?
+
+No. One iPhone can track unlimited pets, medications, and preventive due dates on the free tier without ads. Paid Household plans are only needed for live multi-caregiver syncing or Vet Summary PDF export.
+
+## Is Flock available on Android?
+
+No. Flock requires iPhone running iOS 16.4 or later. Households with mixed iPhone and Android caregivers should use a cross-platform app or a printable fridge chart.
+
+## How many people can share a Flock Household plan?
+
+One Flock Household plan covers every pet in the home and supports live sharing for up to 5 iPhone caregivers joined via a private invite code.
+
+## How does Flock prevent double-dosing when two people care for the same pet?
+
+Each due medication appears on a shared Today list. When one caregiver taps Given, the entry updates with that person's name and the exact minute the dose was recorded, so the next person sees it is already done.
+
+## Can a pet sitter use Flock for a weekend trip?
+
+Yes, if the sitter uses an iPhone. You can add them to your Household via private invite code so they see the Today schedule and log each dose live. If the sitter does not use an iPhone, use the free browser sitter handoff PDF tool at https://listingrail.com/tools/pet-sitter-handoff/.
+
+## Does Flock calculate medication dosages or give veterinary advice?
+
+No. Flock is a personal care log and reminder tool. You enter the exact dose and timing from your veterinarian's instructions, and Flock tracks when each dose is given.
+
+## What does the Vet Summary PDF include?
+
+Included with Flock Household, Vet Summary PDF exports a clean summary of active medications, schedules, and logged dose history to share with a vet clinic or specialist.
+
+## Are the printable pet medication and feeding charts really free without signup?
+
+Yes. All three browser generators at https://listingrail.com/tools/pet-care/ and the chart tool at https://try.flockpetcare.com/pet-medication-chart generate US Letter or A4 PDFs directly in your browser tab without an account.
+
+## Do the browser printable tools save or upload my pet's information?
+
+No. Form entries stay in the local browser tab, clear when you reload the page, and are not sent to Listingrail servers.
+
+Official links: https://apps.apple.com/us/app/flock-multi-pet-meds/id6801856700, https://www.flockpetcare.com/, and https://listingrail.com/pet-health/.
+
+Last verified: 2026-12-25. Snapshot: 2026-12-25.

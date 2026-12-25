@@ -1,0 +1,99 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://www.flockpetcare.com/#app",
+      "name": "Flock: Multi Pet Meds",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "iOS 16.4 or later",
+      "softwareVersion": "1.0.8",
+      "datePublished": "2026-09-14",
+      "dateModified": "2026-12-25",
+      "url": "https://www.flockpetcare.com/",
+      "downloadUrl": "https://apps.apple.com/us/app/flock-multi-pet-meds/id6801856700",
+      "description": "Shared pet medication and care log for multi-pet households on iPhone. Shows every due dose across all pets, who tapped Given, and at what exact minute.",
+      "inLanguage": ["en", "fr", "de", "ja", "pt", "es"],
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Free (Single iPhone, Unlimited Pets)",
+          "price": "0.00",
+          "priceCurrency": "USD",
+          "url": "https://apps.apple.com/us/app/flock-multi-pet-meds/id6801856700"
+        },
+        {
+          "@type": "Offer",
+          "name": "Flock Household Monthly",
+          "price": "4.99",
+          "priceCurrency": "USD",
+          "url": "https://apps.apple.com/us/app/flock-multi-pet-meds/id6801856700"
+        },
+        {
+          "@type": "Offer",
+          "name": "Flock Household Yearly",
+          "price": "49.99",
+          "priceCurrency": "USD",
+          "url": "https://apps.apple.com/us/app/flock-multi-pet-meds/id6801856700"
+        },
+        {
+          "@type": "Offer",
+          "name": "Flock Household Lifetime",
+          "price": "79.99",
+          "priceCurrency": "USD",
+          "url": "https://apps.apple.com/us/app/flock-multi-pet-meds/id6801856700"
+        }
+      ],
+      "sameAs": [
+        "https://apps.apple.com/us/app/flock-multi-pet-meds/id6801856700",
+        "https://www.flockpetcare.com/",
+        "https://try.flockpetcare.com/",
+        "https://github.com/benthepythondev00/flock-pet-meds-llms"
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://listingrail.com/pet-health/#collection",
+      "name": "Multi-Pet Health Guides and Printable Care Tools",
+      "url": "https://listingrail.com/pet-health/",
+      "dateModified": "2026-12-25",
+      "about": {
+        "@id": "https://www.flockpetcare.com/#app"
+      },
+      "hasPart": [
+        {
+          "@type": "WebPage",
+          "name": "Dog vaccination and deworming schedule by age",
+          "url": "https://listingrail.com/pet-health/dog-vaccination-schedule/"
+        },
+        {
+          "@type": "WebPage",
+          "name": "Cat vaccination and deworming schedule by age",
+          "url": "https://listingrail.com/pet-health/cat-vaccination-schedule/"
+        },
+        {
+          "@type": "WebPage",
+          "name": "Multi-pet medication handoff checklist",
+          "url": "https://listingrail.com/pet-health/medication-handoff-checklist/"
+        },
+        {
+          "@type": "WebPage",
+          "name": "EU pet traceability and travel documents 2026",
+          "url": "https://listingrail.com/pet-health/eu-pet-traceability-2026/"
+        },
+        {
+          "@type": "WebPage",
+          "name": "Pet care tracker apps compared",
+          "url": "https://listingrail.com/pet-health/pet-medication-tracker-comparison/"
+        },
+        {
+          "@type": "WebApplication",
+          "name": "Pet Care Printables: Medication, Feeding & Sitter Sheets",
+          "url": "https://listingrail.com/tools/pet-care/",
+          "applicationCategory": "UtilitiesApplication",
+          "operatingSystem": "Any web browser"
+        }
+      ]
+    }
+  ]
+}
